@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ebony-bar?ref=github)
 
-![Ebony Bar template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2100b-533b-7255-a3b0-dce02a14d782/1796180469372.webp)
+![Ebony Bar](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2100b-533b-7255-a3b0-dce02a14d782/1796180469372.webp)
 
 [Download the sample PDF](ebony-bar.pdf)
 
